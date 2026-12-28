@@ -1,5 +1,7 @@
 # RedLupa · descargas
 
+> **RedLupa ahora se llama Redar.** Las versiones nuevas están en [Redar-releases](https://github.com/tober019-pixel/Redar-releases). Las copias de RedLupa instaladas no se actualizan solas a Redar: descárgala de allí.
+
 **RedLupa** es un escáner de la red local para Windows y Android.
 Aquí se publican sus instaladores; el código fuente es privado.
 
